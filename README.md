@@ -7,8 +7,8 @@ Provides `<script type="pluto">` and high-level APIs.
 You simply need to load a suitable WASM build of libpluto, and then PlutoScript itself:
 
 ```html
-<script src="https://pluto-lang.org/wasm-builds/out/libpluto/0.13.2/libpluto.js"></script>
-<link rel="preload" href="https://pluto-lang.org/wasm-builds/out/libpluto/0.13.2/libpluto.wasm" as="fetch" type="application/wasm" crossorigin>
+<script src="https://pluto-lang.org/wasm-builds/pluto/0.13.3/libpluto.js" integrity="sha384-8DyF3kX2ceDHy5tY66xfqtsH6s5J1Wny1QbHZdl4/2XVmRacMiMhLnjGDY4fkhK7" crossorigin="anonymous"></script>
+<link rel="preload" href="https://pluto-lang.org/wasm-builds/pluto/0.13.3/libpluto.wasm" as="fetch" type="application/wasm" crossorigin>
 <script src="https://cdn.jsdelivr.net/gh/PlutoLang/PlutoScript@0.1.2/plutoscript.js"></script>
 ```
 
